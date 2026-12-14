@@ -1,0 +1,4 @@
+# DanceSong shared song list
+# One song per line: title | URL
+
+ヨーデル食べ放題 | https://youtu.be/A30G9WmTfoc?si=TYZQan7axzczfjwn
